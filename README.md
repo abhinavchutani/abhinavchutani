@@ -105,15 +105,6 @@ A search tool for finding past corporate decisions.
 
 </details>
 
-## 📊 2026 contributions
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abhinavchutani/abhinavchutani/main/assets/contrib-2026-dark.svg" />
-    <img alt="2026 contribution graph" src="https://raw.githubusercontent.com/abhinavchutani/abhinavchutani/main/assets/contrib-2026-light.svg" />
-  </picture>
-</p>
-
 ---
 
 <div align="center">
